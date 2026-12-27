@@ -1,6 +1,6 @@
 import java.nio.charset.StandardCharsets;
 
-public class UTF8Encoding {
+public class CodingStandards {
     public static void main(String[] args) {
         String germanWord = "Hallo, Auf wiedersehen!";
 
